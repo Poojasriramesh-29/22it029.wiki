@@ -8,5 +8,6 @@ create github account,account name:poojasriramesh-29
 Created the folder and created text document
 performed git commands
 ![image](https://github.com/user-attachments/assets/6de714ce-9c6c-4c28-9cc5-86b73de7f125)
+files have been inserted
 
 
