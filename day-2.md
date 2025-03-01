@@ -18,6 +18,8 @@ pulled the image getting started
 ![image](https://github.com/user-attachments/assets/ff2c8e4b-7ea4-4334-bdba-56cdec5d42fc)
 docker run getting-started
 ![image](https://github.com/user-attachments/assets/a962ea0c-d5ff-4e15-a362-17d560d64185)
+created a python application 
+![image](https://github.com/user-attachments/assets/8f0bb085-6e59-49f2-b8ed-51ca319eed50)
 
 
 
