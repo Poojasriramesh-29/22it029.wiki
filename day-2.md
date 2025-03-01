@@ -10,6 +10,9 @@ steps to delete the docker image: docker rmi nginx
 ![image](https://github.com/user-attachments/assets/a2714905-f532-47d0-bc05-1c10096d3c6a)
 docker run command:hello-world
 ![image](https://github.com/user-attachments/assets/1863a71c-c3bc-4c78-b2da-c2f24c43cdc5)
+docker container ls,docker ps,docker ps-a
+![image](https://github.com/user-attachments/assets/025f13c8-b03c-46ab-9007-5fb6f09654bb)
+
 
 
 
