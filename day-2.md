@@ -16,6 +16,9 @@ docker rm command to delete the command
 ![image](https://github.com/user-attachments/assets/73d487ae-51a1-4ac6-84ba-eb9fc8c6541c)
 pulled the image getting started
 ![image](https://github.com/user-attachments/assets/ff2c8e4b-7ea4-4334-bdba-56cdec5d42fc)
+docker run getting-started
+![image](https://github.com/user-attachments/assets/a962ea0c-d5ff-4e15-a362-17d560d64185)
+
 
 
 
