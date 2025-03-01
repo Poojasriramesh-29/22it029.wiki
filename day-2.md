@@ -8,6 +8,9 @@ downloaded the docker image:hello-world
 ![image](https://github.com/user-attachments/assets/e4d5efdf-00e9-485a-9c5e-8264c3848b94)
 steps to delete the docker image: docker rmi nginx
 ![image](https://github.com/user-attachments/assets/a2714905-f532-47d0-bc05-1c10096d3c6a)
+docker run command:hello-world
+![image](https://github.com/user-attachments/assets/1863a71c-c3bc-4c78-b2da-c2f24c43cdc5)
+
 
 
 
