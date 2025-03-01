@@ -12,6 +12,9 @@ docker run command:hello-world
 ![image](https://github.com/user-attachments/assets/1863a71c-c3bc-4c78-b2da-c2f24c43cdc5)
 docker container ls,docker ps,docker ps-a
 ![image](https://github.com/user-attachments/assets/025f13c8-b03c-46ab-9007-5fb6f09654bb)
+docker rm command to delete the command
+![image](https://github.com/user-attachments/assets/73d487ae-51a1-4ac6-84ba-eb9fc8c6541c)
+
 
 
 
