@@ -14,6 +14,8 @@ docker container ls,docker ps,docker ps-a
 ![image](https://github.com/user-attachments/assets/025f13c8-b03c-46ab-9007-5fb6f09654bb)
 docker rm command to delete the command
 ![image](https://github.com/user-attachments/assets/73d487ae-51a1-4ac6-84ba-eb9fc8c6541c)
+pulled the image getting started
+![image](https://github.com/user-attachments/assets/ff2c8e4b-7ea4-4334-bdba-56cdec5d42fc)
 
 
 
