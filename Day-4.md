@@ -5,3 +5,6 @@ added the pipeline
 ![image](https://github.com/user-attachments/assets/1d26db5b-965e-42da-a004-3fb3206e4cbb)
 job was successful in git actions
 ![image](https://github.com/user-attachments/assets/530270a7-00db-49f7-ac97-32dacf41c44f)
+![image](https://github.com/user-attachments/assets/10e9041c-88e3-415d-b27e-5da84d5731bc)
+the docker pipeline action was also commited
+
