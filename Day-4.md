@@ -7,4 +7,6 @@ job was successful in git actions
 ![image](https://github.com/user-attachments/assets/530270a7-00db-49f7-ac97-32dacf41c44f)
 ![image](https://github.com/user-attachments/assets/10e9041c-88e3-415d-b27e-5da84d5731bc)
 the docker pipeline action was also commited
+![image](https://github.com/user-attachments/assets/ef616226-38a6-41a2-93c2-fcf6eea7a2ce)
+
 
